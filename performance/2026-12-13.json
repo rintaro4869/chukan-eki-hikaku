@@ -1,0 +1,46 @@
+{
+  "date_jst": "2026-12-13",
+  "base": "7a88b35a25",
+  "machine": "macOS arm64, 8 GiB RAM",
+  "method": "Fresh processes, alternating old/new order per pair. Median across runs unless otherwise labelled.",
+  "final": {
+    "before": {
+      "normal": {
+        "median_ms": 0.00222,
+        "cpu_ms": 0.00495,
+        "sampled_heap": 8444432
+      },
+      "long": {
+        "median_ms": 0.01347,
+        "cpu_ms": 0.01444,
+        "sampled_heap": 8469416
+      },
+      "whole_process": {
+        "rss_bytes": 69304320,
+        "cpu_ms": 258.918,
+        "wall_ms": 206.769
+      }
+    },
+    "after": {
+      "normal": {
+        "median_ms": 0.00176,
+        "cpu_ms": 0.0045,
+        "sampled_heap": 8426800
+      },
+      "long": {
+        "median_ms": 0.01121,
+        "cpu_ms": 0.0122,
+        "sampled_heap": 8385256
+      },
+      "whole_process": {
+        "rss_bytes": 70352896,
+        "cpu_ms": 235.715,
+        "wall_ms": 182.997
+      }
+    },
+    "repeats": 5,
+    "entry": "performance/benchmark.mjs",
+    "host": "macOS arm64",
+    "node": "24.13.0"
+  }
+}
