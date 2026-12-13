@@ -1,12 +1,12 @@
+const comparisonPage = 'https://ekidoko.com/compare/'
+
 export default {
   fetch(request) {
-    const source = new URL(request.url)
-    const destination = new URL('https://ekidoko.com/compare/')
-    destination.search = source.search
+    const query = new URL(request.url).search
     return new Response(null, {
       status: 301,
       headers: {
-        Location: destination.toString(),
+        Location: comparisonPage + query,
         'Cache-Control': 'public, max-age=3600',
       },
     })
